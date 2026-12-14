@@ -1,11 +1,204 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="248" viewBox="0 0 880 248" role="img">
- <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101c2a"/><stop offset="1" stop-color="#10151f"/></linearGradient>
- <linearGradient id="glow"><stop stop-color="#5eead4" stop-opacity="0"/><stop offset=".5" stop-color="#5eead4"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></linearGradient></defs>
- <style>text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:monospace;letter-spacing:1px}.pulse{animation:pulse 4s ease-in-out infinite}.trace{stroke-dasharray:6 420;animation:trace 7s linear infinite}.sweep{animation:sweep 8s linear infinite}@keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}@keyframes trace{to{stroke-dashoffset:-426}}@keyframes sweep{0%{transform:translateX(-180px)}100%{transform:translateX(1000px)}}@media(prefers-reduced-motion:reduce){.pulse,.trace,.sweep{animation:none}}</style>
- <rect x="1" y="1" width="878" height="246" rx="14" fill="url(#bg)" stroke="#2c3b4c"/>
- <path d="M570 20V236" stroke="#294054" opacity=".35"/><path d="M602 20V236" stroke="#294054" opacity=".35"/><path d="M634 20V236" stroke="#294054" opacity=".35"/><path d="M666 20V236" stroke="#294054" opacity=".35"/><path d="M698 20V236" stroke="#294054" opacity=".35"/><path d="M730 20V236" stroke="#294054" opacity=".35"/><path d="M762 20V236" stroke="#294054" opacity=".35"/><path d="M794 20V236" stroke="#294054" opacity=".35"/><path d="M826 20V236" stroke="#294054" opacity=".35"/><path d="M550 30H850" stroke="#294054" opacity=".35"/><path d="M550 62H850" stroke="#294054" opacity=".35"/><path d="M550 94H850" stroke="#294054" opacity=".35"/><path d="M550 126H850" stroke="#294054" opacity=".35"/><path d="M550 158H850" stroke="#294054" opacity=".35"/><path d="M550 190H850" stroke="#294054" opacity=".35"/><path d="M550 222H850" stroke="#294054" opacity=".35"/><path d="M580 200H630V136H690V78H740V136H810V39" fill="none" stroke="#3b5665" stroke-width="2"/>
-<path class="trace" d="M580 200H630V136H690V78H740V136H810V39" fill="none" stroke="#5eead4" stroke-width="4" stroke-linecap="round"/>
-<g fill="#5eead4"><circle cx="630" cy="136" r="5" class="pulse"/><circle cx="690" cy="78" r="5"/><circle cx="740" cy="136" r="5" class="pulse"/><circle cx="810" cy="39" r="5"/></g>
-<rect x="24" y="25" width="7" height="24" rx="3" fill="#5eead4"/>
-<text x="42" y="42" font-size="14" fill="#5eead4" font-weight="700" class="mono">MR / ENGINEERING PROFILE</text><text x="24" y="104" font-size="46" fill="#f2f6fa" font-weight="700" class="">Muhamad Ramdani</text><text x="26" y="141" font-size="20" fill="#5eead4" font-weight="700" class="">SENIOR FRONTEND ENGINEER</text><text x="26" y="167" font-size="17" fill="#c2cfdd" font-weight="400" class="">Full-Stack Development  /  Enterprise Applications</text><text x="26" y="218" font-size="14" fill="#e5edf5" font-weight="700" class="mono">SINCE 2012</text><text x="180" y="218" font-size="14" fill="#b2c4d4" font-weight="400" class="mono">BOGOR, ID</text><circle cx="327" cy="213" r="5" fill="#5eead4" class="pulse"/><text x="342" y="218" font-size="13" fill="#5eead4" font-weight="400" class="mono">OPEN TO OPPORTUNITIES</text><path d="M24 190H520" stroke="#324557"/>
- </svg>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1b29"/>
+      <stop offset="55%" stop-color="#101824"/>
+      <stop offset="100%" stop-color="#0d131d"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#355168"/>
+      <stop offset="50%" stop-color="#253647"/>
+      <stop offset="100%" stop-color="#1f3444"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#5eead4" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#5eead4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glowCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#5eead4" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#5eead4" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="orbTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#0ea5e9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0f1b29" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbSky" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#1e3a5f" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0f1b29" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="878" height="246" rx="14"/>
+    </clipPath>
+    
+<linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#5eead4" stop-opacity="0.16"/>
+  <stop offset="100%" stop-color="#5eead4" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="gridClip">
+  <rect x="542" y="18" width="314" height="212" rx="8"/>
+</clipPath>
+
+  </defs>
+  <style>
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, Helvetica, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; letter-spacing: 1.1px; }
+.pulse { animation: pulse 3.2s ease-in-out infinite; }
+.pulse-slow { animation: pulse 5s ease-in-out infinite; }
+.blink { animation: blink 1.15s steps(1, end) infinite; }
+.ping { transform-box: fill-box; transform-origin: center; animation: ping 3s cubic-bezier(0, 0, 0.2, 1) infinite; }
+.trace { stroke-dasharray: 46 420; animation: trace 5.4s linear infinite; }
+.trace-dim { stroke-dasharray: 18 420; animation: trace 5.4s linear infinite; animation-delay: -0.35s; }
+.trace-slow { stroke-dasharray: 80 560; animation: traceSlow 7.5s linear infinite; }
+.sweep { animation: sweep 7s ease-in-out infinite; }
+.sweep-rev { animation: sweepRev 8.5s ease-in-out infinite; }
+.sheen { animation: sheen 9s ease-in-out infinite; }
+.float-y { animation: floatY 4.2s ease-in-out infinite; }
+.arrow-nudge { animation: arrowNudge 3.2s ease-in-out infinite; }
+.rail-drop { stroke-dasharray: 12 44; animation: railDrop 2.8s linear infinite; }
+.orb { animation: orbDrift 11s ease-in-out infinite; }
+.bar-1 { transform-box: fill-box; transform-origin: bottom; animation: barBounce 1.8s ease-in-out infinite; }
+.bar-2 { transform-box: fill-box; transform-origin: bottom; animation: barBounce 1.8s ease-in-out infinite -0.45s; }
+.bar-3 { transform-box: fill-box; transform-origin: bottom; animation: barBounce 1.8s ease-in-out infinite -0.9s; }
+.scan { animation: scanY 6s linear infinite; }
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.45; }
+  50% { opacity: 1; }
+}
+@keyframes blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+@keyframes ping {
+  0% { transform: scale(1); opacity: 0.8; }
+  75%, 100% { transform: scale(3.2); opacity: 0; }
+}
+@keyframes trace {
+  from { stroke-dashoffset: 46; }
+  to { stroke-dashoffset: -420; }
+}
+@keyframes traceSlow {
+  from { stroke-dashoffset: 80; }
+  to { stroke-dashoffset: -560; }
+}
+@keyframes sweep {
+  0% { transform: translateX(-220px); opacity: 0; }
+  15% { opacity: 1; }
+  85% { opacity: 1; }
+  100% { transform: translateX(1020px); opacity: 0; }
+}
+@keyframes sweepRev {
+  0% { transform: translateX(1020px); opacity: 0; }
+  15% { opacity: 0.9; }
+  85% { opacity: 0.9; }
+  100% { transform: translateX(-220px); opacity: 0; }
+}
+@keyframes sheen {
+  0%, 62% { transform: translateX(-340px); opacity: 0; }
+  70% { opacity: 0.22; }
+  88% { opacity: 0.12; }
+  100% { transform: translateX(1180px); opacity: 0; }
+}
+@keyframes floatY {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-4px); }
+}
+@keyframes arrowNudge {
+  0%, 65%, 100% { transform: translate(0px, 0px); opacity: 0.85; }
+  80% { transform: translate(3px, -3px); opacity: 1; }
+}
+@keyframes railDrop {
+  from { stroke-dashoffset: 56; }
+  to { stroke-dashoffset: 0; }
+}
+@keyframes orbDrift {
+  0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.5; }
+  50% { transform: translate(-28px, 16px) scale(1.12); opacity: 0.85; }
+}
+@keyframes barBounce {
+  0%, 100% { transform: scaleY(0.35); opacity: 0.55; }
+  50% { transform: scaleY(1); opacity: 1; }
+}
+@keyframes scanY {
+  0% { transform: translateY(-10px); opacity: 0; }
+  15% { opacity: 0.5; }
+  85% { opacity: 0.5; }
+  100% { transform: translateY(220px); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pulse, .pulse-slow, .blink, .ping, .trace, .trace-dim, .trace-slow,
+  .sweep, .sweep-rev, .sheen, .float-y, .arrow-nudge, .rail-drop,
+  .orb, .bar-1, .bar-2, .bar-3, .scan {
+    animation: none !important;
+  }
+}
+</style>
+  <rect x="1" y="1" width="878" height="246" rx="14" fill="url(#bg)" stroke="url(#borderGrad)" stroke-width="1.2"/>
+  <g clip-path="url(#cardClip)">
+    
+<!-- Ambient glowing orbs -->
+<circle cx="745" cy="115" r="170" fill="url(#orbTeal)" class="orb"/>
+<circle cx="150" cy="40" r="130" fill="url(#orbSky)" class="pulse-slow"/>
+
+<!-- Subtle top border energy beam -->
+<rect x="0" y="1" width="180" height="2" fill="url(#glow)" class="sweep"/>
+
+<!-- Subtle diagonal sheen across hero -->
+<polygon points="0,0 110,0 -30,256 -140,256" fill="url(#sheenGrad)" class="sheen"/>
+
+<!-- Telemetry grid + animated scan line -->
+<g clip-path="url(#gridClip)">
+  <path d="M566 18V232" stroke="#243a4f" stroke-width="1" opacity="0.38"/><path d="M598 18V232" stroke="#243a4f" stroke-width="1" opacity="0.38"/><path d="M630 18V232" stroke="#243a4f" stroke-width="1" opacity="0.38"/><path d="M662 18V232" stroke="#243a4f" stroke-width="1" opacity="0.38"/><path d="M694 18V232" stroke="#243a4f" stroke-width="1" opacity="0.38"/><path d="M726 18V232" stroke="#243a4f" stroke-width="1" opacity="0.38"/><path d="M758 18V232" stroke="#243a4f" stroke-width="1" opacity="0.38"/><path d="M790 18V232" stroke="#243a4f" stroke-width="1" opacity="0.38"/><path d="M822 18V232" stroke="#243a4f" stroke-width="1" opacity="0.38"/><path d="M854 18V232" stroke="#243a4f" stroke-width="1" opacity="0.38"/><path d="M542 28H856" stroke="#243a4f" stroke-width="1" opacity="0.38"/><path d="M542 60H856" stroke="#243a4f" stroke-width="1" opacity="0.38"/><path d="M542 92H856" stroke="#243a4f" stroke-width="1" opacity="0.38"/><path d="M542 124H856" stroke="#243a4f" stroke-width="1" opacity="0.38"/><path d="M542 156H856" stroke="#243a4f" stroke-width="1" opacity="0.38"/><path d="M542 188H856" stroke="#243a4f" stroke-width="1" opacity="0.38"/><path d="M542 220H856" stroke="#243a4f" stroke-width="1" opacity="0.38"/>
+  <rect x="542" y="18" width="314" height="2" fill="url(#glowCyan)" class="scan"/>
+  <path d="M566 196 H626 V132 H690 V76 H746 V132 H814 V42 V220 H566 Z" fill="url(#areaGrad)"/>
+  <path d="M566 196 H626 V132 H690 V76 H746 V132 H814 V42" fill="none" stroke="#2d4c5e" stroke-width="2"/>
+  <path class="trace-dim" d="M566 196 H626 V132 H690 V76 H746 V132 H814 V42" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+  <path class="trace" d="M566 196 H626 V132 H690 V76 H746 V132 H814 V42" fill="none" stroke="#5eead4" stroke-width="3.6" stroke-linecap="round" filter="url(#softGlow)"/>
+</g>
+
+<!-- Milestone nodes with radar pings -->
+<g fill="#5eead4">
+  <circle cx="626" cy="132" r="5" class="ping" fill="none" stroke="#5eead4" stroke-width="1.6"/>
+  <circle cx="626" cy="132" r="4.5" filter="url(#softGlow)"/>
+
+  <circle cx="690" cy="76" r="5" class="ping" fill="none" stroke="#38bdf8" stroke-width="1.6" style="animation-delay:-1s"/>
+  <circle cx="690" cy="76" r="4.5" fill="#38bdf8"/>
+
+  <circle cx="746" cy="132" r="5" class="ping" fill="none" stroke="#5eead4" stroke-width="1.6" style="animation-delay:-1.9s"/>
+  <circle cx="746" cy="132" r="4.5"/>
+
+  <circle cx="814" cy="42" r="5.5" class="ping" fill="none" stroke="#5eead4" stroke-width="1.8" style="animation-delay:-0.5s"/>
+  <circle cx="814" cy="42" r="5" filter="url(#softGlow)"/>
+</g>
+
+<!-- Small live telemetry tag bottom-right -->
+<g transform="translate(692, 206)">
+  <rect x="0" y="0" width="154" height="22" rx="11" fill="#132233" stroke="#2a4358"/>
+  <circle cx="14" cy="11" r="3" fill="#5eead4" class="pulse"/>
+  <text x="24" y="15" font-size="10.5" fill="#9fb6c8" class="mono">SYS · 2012—2026</text>
+</g>
+
+<!-- Left accent bar -->
+<rect x="24" y="26" width="6" height="22" rx="3" fill="#5eead4" class="pulse" filter="url(#softGlow)"/>
+<text x="40" y="42" font-size="13.5" fill="#5eead4" font-weight="700" class="mono">MR / ENGINEERING PROFILE</text><text x="24" y="102" font-size="46" fill="#f4f8fc" font-weight="700" class="">Muhamad Ramdani</text><text x="26" y="139" font-size="19.5" fill="#5eead4" font-weight="700" class="">SENIOR FRONTEND ENGINEER</text><text x="26" y="166" font-size="16.5" fill="#c2cfdd" font-weight="400" class="">Full-Stack Development  /  Enterprise Applications</text><path d="M24 190 H520" stroke="#293d50" stroke-width="1"/><path d="M24 190 H140" stroke="#5eead4" stroke-width="1.5" opacity="0.65"/><text x="26" y="219" font-size="13.5" fill="#e8f0f7" font-weight="700" class="mono">SINCE 2012</text><text x="152" y="219" font-size="13.5" fill="#9db4c8" font-weight="400" class="mono">BOGOR, ID</text>
+<circle cx="282" cy="214" r="5" class="ping" fill="none" stroke="#5eead4" stroke-width="1.5"/>
+<circle cx="282" cy="214" r="4.2" fill="#5eead4" filter="url(#softGlow)"/>
+<text x="296" y="219" font-size="13" fill="#5eead4" font-weight="700" class="mono">OPEN TO OPPORTUNITIES</text><rect x="498" y="207" width="7" height="14" rx="1" fill="#5eead4" class="blink"/>
+  </g>
+</svg>

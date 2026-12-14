@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://muhramdani.com"><img src="https://img.shields.io/badge/Portfolio-View%20work-155e75?style=for-the-badge" alt="Portfolio"/></a>
-  <a href="https://linkedin.com/in/mrramdani"><img src="https://img.shields.io/badge/LinkedIn-Connect-155e75?style=for-the-badge&amp;logo=linkedin" alt="LinkedIn"/></a>
-  <a href="mailto:mr.ramdani@outlook.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-155e75?style=for-the-badge" alt="Email"/></a>
+  <a href="https://muhramdani.com"><img src="https://img.shields.io/badge/Portfolio-View%20work-0e7490?style=for-the-badge&amp;labelColor=111c2b" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/mrramdani"><img src="https://img.shields.io/badge/LinkedIn-Connect-0e7490?style=for-the-badge&amp;logo=linkedin&amp;logoColor=5eead4&amp;labelColor=111c2b" alt="LinkedIn"/></a>
+  <a href="mailto:mr.ramdani@outlook.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-0f766e?style=for-the-badge&amp;labelColor=111c2b" alt="Email"/></a>
 </p>
 
 Senior Frontend Engineer with experience since 2012 delivering enterprise interfaces across banking, securities, insurance, energy, and education. I also build independent full-stack applications with secure authentication and maintainable architecture.
@@ -28,7 +28,7 @@ Senior Frontend Engineer with experience since 2012 delivering enterprise interf
 
 ## 03 / Independent projects
 
-<a href="https://lamar.muhramdani.com/"><img src="assets/lamar.svg" width="100%" alt="Lamar — NUXT · REDIS · TURNSTILE. Argon2id, TOTP 2FA, AES-256-GCM encryption. Rate limiting, CSRF protection and route guards" /></a>
+<a href="https://lamar.muhramdani.com/"><img src="assets/lamar.svg" width="100%" alt="Lamar — NUXT 4 · MARIADB · REDIS · TURNSTILE. Argon2id, RFC 6238 TOTP 2FA &amp; AES-256-GCM encryption at rest. Fail-closed rate limiting, CSRF protection &amp; session guards" /></a>
 
 [Source code](https://github.com/mramdhani/lamar) · [Live demo](https://lamar.muhramdani.com/)
 

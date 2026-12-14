@@ -1,7 +1,193 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="176" viewBox="0 0 880 176" role="img">
- <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101c2a"/><stop offset="1" stop-color="#10151f"/></linearGradient>
- <linearGradient id="glow"><stop stop-color="#5eead4" stop-opacity="0"/><stop offset=".5" stop-color="#5eead4"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></linearGradient></defs>
- <style>text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:monospace;letter-spacing:1px}.pulse{animation:pulse 4s ease-in-out infinite}.trace{stroke-dasharray:6 420;animation:trace 7s linear infinite}.sweep{animation:sweep 8s linear infinite}@keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}@keyframes trace{to{stroke-dashoffset:-426}}@keyframes sweep{0%{transform:translateX(-180px)}100%{transform:translateX(1000px)}}@media(prefers-reduced-motion:reduce){.pulse,.trace,.sweep{animation:none}}</style>
- <rect x="1" y="1" width="878" height="174" rx="14" fill="url(#bg)" stroke="#2c3b4c"/>
- <text x="24" y="32" font-size="14" fill="#5eead4" font-weight="700" class="mono">01  /  ENGINEERING FOCUS</text><rect x="24" y="49" width="272" height="104" rx="10" fill="#172332" stroke="#344658"/><rect x="36" y="62" width="4" height="26" rx="2" fill="#5eead4" class="pulse"/><text x="48" y="79" font-size="14" fill="#5eead4" font-weight="700" class="mono">FRONTEND</text><text x="38" y="107" font-size="17" fill="#f1f5f9" font-weight="700" class="">Angular · Vue · Nuxt</text><text x="38" y="130" font-size="15" fill="#bac9d6" font-weight="400" class="">React · Next.js · TypeScript</text><rect x="304" y="49" width="272" height="104" rx="10" fill="#172332" stroke="#344658"/><rect x="316" y="62" width="4" height="26" rx="2" fill="#5eead4" class="pulse"/><text x="328" y="79" font-size="14" fill="#5eead4" font-weight="700" class="mono">ENTERPRISE</text><text x="318" y="107" font-size="17" fill="#f1f5f9" font-weight="700" class="">Liferay DXP · FreeMarker</text><text x="318" y="130" font-size="15" fill="#bac9d6" font-weight="400" class="">Reusable CMS components</text><rect x="584" y="49" width="272" height="104" rx="10" fill="#172332" stroke="#344658"/><rect x="596" y="62" width="4" height="26" rx="2" fill="#5eead4" class="pulse"/><text x="608" y="79" font-size="14" fill="#5eead4" font-weight="700" class="mono">FULL STACK</text><text x="598" y="107" font-size="17" fill="#f1f5f9" font-weight="700" class="">NestJS · Laravel · SQL</text><text x="598" y="130" font-size="15" fill="#bac9d6" font-weight="400" class="">Secure authentication</text>
- </svg>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1b29"/>
+      <stop offset="55%" stop-color="#101824"/>
+      <stop offset="100%" stop-color="#0d131d"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#355168"/>
+      <stop offset="50%" stop-color="#253647"/>
+      <stop offset="100%" stop-color="#1f3444"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#5eead4" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#5eead4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glowCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#5eead4" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#5eead4" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="orbTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#0ea5e9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0f1b29" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbSky" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#1e3a5f" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0f1b29" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="878" height="174" rx="14"/>
+    </clipPath>
+    
+  </defs>
+  <style>
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, Helvetica, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; letter-spacing: 1.1px; }
+.pulse { animation: pulse 3.2s ease-in-out infinite; }
+.pulse-slow { animation: pulse 5s ease-in-out infinite; }
+.blink { animation: blink 1.15s steps(1, end) infinite; }
+.ping { transform-box: fill-box; transform-origin: center; animation: ping 3s cubic-bezier(0, 0, 0.2, 1) infinite; }
+.trace { stroke-dasharray: 46 420; animation: trace 5.4s linear infinite; }
+.trace-dim { stroke-dasharray: 18 420; animation: trace 5.4s linear infinite; animation-delay: -0.35s; }
+.trace-slow { stroke-dasharray: 80 560; animation: traceSlow 7.5s linear infinite; }
+.sweep { animation: sweep 7s ease-in-out infinite; }
+.sweep-rev { animation: sweepRev 8.5s ease-in-out infinite; }
+.sheen { animation: sheen 9s ease-in-out infinite; }
+.float-y { animation: floatY 4.2s ease-in-out infinite; }
+.arrow-nudge { animation: arrowNudge 3.2s ease-in-out infinite; }
+.rail-drop { stroke-dasharray: 12 44; animation: railDrop 2.8s linear infinite; }
+.orb { animation: orbDrift 11s ease-in-out infinite; }
+.bar-1 { transform-box: fill-box; transform-origin: bottom; animation: barBounce 1.8s ease-in-out infinite; }
+.bar-2 { transform-box: fill-box; transform-origin: bottom; animation: barBounce 1.8s ease-in-out infinite -0.45s; }
+.bar-3 { transform-box: fill-box; transform-origin: bottom; animation: barBounce 1.8s ease-in-out infinite -0.9s; }
+.scan { animation: scanY 6s linear infinite; }
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.45; }
+  50% { opacity: 1; }
+}
+@keyframes blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+@keyframes ping {
+  0% { transform: scale(1); opacity: 0.8; }
+  75%, 100% { transform: scale(3.2); opacity: 0; }
+}
+@keyframes trace {
+  from { stroke-dashoffset: 46; }
+  to { stroke-dashoffset: -420; }
+}
+@keyframes traceSlow {
+  from { stroke-dashoffset: 80; }
+  to { stroke-dashoffset: -560; }
+}
+@keyframes sweep {
+  0% { transform: translateX(-220px); opacity: 0; }
+  15% { opacity: 1; }
+  85% { opacity: 1; }
+  100% { transform: translateX(1020px); opacity: 0; }
+}
+@keyframes sweepRev {
+  0% { transform: translateX(1020px); opacity: 0; }
+  15% { opacity: 0.9; }
+  85% { opacity: 0.9; }
+  100% { transform: translateX(-220px); opacity: 0; }
+}
+@keyframes sheen {
+  0%, 62% { transform: translateX(-340px); opacity: 0; }
+  70% { opacity: 0.22; }
+  88% { opacity: 0.12; }
+  100% { transform: translateX(1180px); opacity: 0; }
+}
+@keyframes floatY {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-4px); }
+}
+@keyframes arrowNudge {
+  0%, 65%, 100% { transform: translate(0px, 0px); opacity: 0.85; }
+  80% { transform: translate(3px, -3px); opacity: 1; }
+}
+@keyframes railDrop {
+  from { stroke-dashoffset: 56; }
+  to { stroke-dashoffset: 0; }
+}
+@keyframes orbDrift {
+  0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.5; }
+  50% { transform: translate(-28px, 16px) scale(1.12); opacity: 0.85; }
+}
+@keyframes barBounce {
+  0%, 100% { transform: scaleY(0.35); opacity: 0.55; }
+  50% { transform: scaleY(1); opacity: 1; }
+}
+@keyframes scanY {
+  0% { transform: translateY(-10px); opacity: 0; }
+  15% { opacity: 0.5; }
+  85% { opacity: 0.5; }
+  100% { transform: translateY(220px); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pulse, .pulse-slow, .blink, .ping, .trace, .trace-dim, .trace-slow,
+  .sweep, .sweep-rev, .sheen, .float-y, .arrow-nudge, .rail-drop,
+  .orb, .bar-1, .bar-2, .bar-3, .scan {
+    animation: none !important;
+  }
+}
+</style>
+  <rect x="1" y="1" width="878" height="174" rx="14" fill="url(#bg)" stroke="url(#borderGrad)" stroke-width="1.2"/>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="1" width="140" height="1.8" fill="url(#glow)" class="sweep" style="animation-delay:-2s"/><text x="24" y="32" font-size="13.5" fill="#5eead4" font-weight="700" class="mono">01  /  ENGINEERING FOCUS</text>
+    <rect x="24" y="49" width="272" height="106" rx="11" fill="#14202f" stroke="#2d4154" stroke-width="1"/>
+    <clipPath id="expClip0">
+      <rect x="24" y="49" width="272" height="106" rx="11"/>
+    </clipPath>
+    <g clip-path="url(#expClip0)">
+      <rect x="24" y="49" width="90" height="2" fill="url(#glow)" class="sweep" style="animation-duration:6s;animation-delay:0.0s"/>
+    </g>
+    <rect x="38" y="63" width="4" height="24" rx="2" fill="#5eead4" class="pulse" style="animation-delay:0.0s" filter="url(#softGlow)"/>
+    <!-- Signal equalizer bars -->
+    <g transform="translate(262, 64)" fill="#5eead4">
+      <rect x="0" y="8" width="3" height="12" rx="1.5" class="bar-1" style="animation-delay:0.0s"/>
+      <rect x="6" y="4" width="3" height="16" rx="1.5" class="bar-2" style="animation-delay:0.0s"/>
+      <rect x="12" y="1" width="3" height="19" rx="1.5" class="bar-3" style="animation-delay:0.0s"/>
+    </g>
+    <text x="50" y="80" font-size="13" fill="#5eead4" font-weight="700" class="mono">FRONTEND</text><text x="38" y="109" font-size="17" fill="#f1f5f9" font-weight="700" class="">Angular · Vue · Nuxt</text><text x="38" y="133" font-size="14.5" fill="#adc0d1" font-weight="400" class="">React · Next.js · TypeScript</text>
+    <rect x="304" y="49" width="272" height="106" rx="11" fill="#14202f" stroke="#2d4154" stroke-width="1"/>
+    <clipPath id="expClip1">
+      <rect x="304" y="49" width="272" height="106" rx="11"/>
+    </clipPath>
+    <g clip-path="url(#expClip1)">
+      <rect x="304" y="49" width="90" height="2" fill="url(#glow)" class="sweep" style="animation-duration:6s;animation-delay:1.4s"/>
+    </g>
+    <rect x="318" y="63" width="4" height="24" rx="2" fill="#5eead4" class="pulse" style="animation-delay:-0.7s" filter="url(#softGlow)"/>
+    <!-- Signal equalizer bars -->
+    <g transform="translate(542, 64)" fill="#5eead4">
+      <rect x="0" y="8" width="3" height="12" rx="1.5" class="bar-1" style="animation-delay:-0.7s"/>
+      <rect x="6" y="4" width="3" height="16" rx="1.5" class="bar-2" style="animation-delay:-0.7s"/>
+      <rect x="12" y="1" width="3" height="19" rx="1.5" class="bar-3" style="animation-delay:-0.7s"/>
+    </g>
+    <text x="330" y="80" font-size="13" fill="#5eead4" font-weight="700" class="mono">ENTERPRISE</text><text x="318" y="109" font-size="17" fill="#f1f5f9" font-weight="700" class="">Liferay DXP · FreeMarker</text><text x="318" y="133" font-size="14.5" fill="#adc0d1" font-weight="400" class="">Reusable CMS components</text>
+    <rect x="584" y="49" width="272" height="106" rx="11" fill="#14202f" stroke="#2d4154" stroke-width="1"/>
+    <clipPath id="expClip2">
+      <rect x="584" y="49" width="272" height="106" rx="11"/>
+    </clipPath>
+    <g clip-path="url(#expClip2)">
+      <rect x="584" y="49" width="90" height="2" fill="url(#glow)" class="sweep" style="animation-duration:6s;animation-delay:2.8s"/>
+    </g>
+    <rect x="598" y="63" width="4" height="24" rx="2" fill="#5eead4" class="pulse" style="animation-delay:-1.4s" filter="url(#softGlow)"/>
+    <!-- Signal equalizer bars -->
+    <g transform="translate(822, 64)" fill="#5eead4">
+      <rect x="0" y="8" width="3" height="12" rx="1.5" class="bar-1" style="animation-delay:-1.4s"/>
+      <rect x="6" y="4" width="3" height="16" rx="1.5" class="bar-2" style="animation-delay:-1.4s"/>
+      <rect x="12" y="1" width="3" height="19" rx="1.5" class="bar-3" style="animation-delay:-1.4s"/>
+    </g>
+    <text x="610" y="80" font-size="13" fill="#5eead4" font-weight="700" class="mono">FULL STACK</text><text x="598" y="109" font-size="17" fill="#f1f5f9" font-weight="700" class="">NestJS · Laravel · SQL</text><text x="598" y="133" font-size="14.5" fill="#adc0d1" font-weight="400" class="">Secure authentication</text>
+  </g>
+</svg>
