@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <p align="center">
   <img src="assets/hero.svg" alt="Muhamad Ramdani — Senior Frontend Engineer, Full-Stack Development and Enterprise Applications" width="100%" />
 </p>
@@ -46,3 +47,21 @@ Senior Frontend Engineer with experience since 2012 delivering enterprise interf
 </picture>
 
 <img src="assets/footer.svg" width="100%" alt="Maintainable interfaces, reliable systems, secure by design" />
+=======
+## Hi there 👋
+
+<!--
+**mramdhani/mramdhani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Here are some ideas to get you started:
+
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
+>>>>>>> fa4b9bc5dc1cfb02ede505eabc3498763db42ec9
